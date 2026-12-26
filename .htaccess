@@ -1,0 +1,11 @@
+# Optional: Apache defense-in-depth when DocumentRoot cannot be set to /public
+Options -Indexes
+
+# Note Attention: 
+#  Test this on your Apache environment before relying on it—rewrite rules can 
+#  behave slightly differently depending on host overrides. 
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteRule ^$ public/ [L]
+    RewriteRule ^((?!public/).*)$ public/$1 [L]
+</IfModule>
