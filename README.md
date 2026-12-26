@@ -37,7 +37,7 @@ phpbase/
 ├── .gitignore       # Untracked local, vendor, IDE, and cache files
 ├── .htaccess        # core htaccess file 
 ├── LICENSE          # MIT License
-├──README.md        # Project documentation
+├── README.md        # Project documentation
 └── composer.json    # Composer metadata, dependencies, and autoloading
 ```
 
@@ -45,10 +45,14 @@ phpbase/
 
 ```
 .editorconfig — Standardizes indentation, UTF-8 encoding, and LF line endings across editors.
+.env.example -
 .gitattributes — Normalizes line endings across OSes and excludes dev-only paths from release archives.
 .gitignore — Excludes /vendor/, .env, IDE configs, OS artifacts, logs, and tool caches.
-composer.json — Defines PHP version constraints, PSR-4 namespaces, dependencies, and scripts.
+.htaccess  
 LICENSE — MIT License.
+README.md — readme document for project 
+composer.json — Defines PHP version constraints, PSR-4 namespaces, dependencies, and scripts.
+
 ```
 ## Dev Dependencies  
 
