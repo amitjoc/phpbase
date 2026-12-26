@@ -25,15 +25,20 @@ phpbase/
 ├── docs/            # Architecture notes and project documentation
 ├── logs/            # Runtime log directory (log files ignored by Git)
 ├── public/          # Web server document root
+├── resources        # Public resoucres like css,images and js 
 ├── src/
 │   └── Model/       # PSR-4 application source code
+├── temps            # files which are not log or part of code but temprory in nature
 ├── tests/           # Automated test suite
+├── vendors          # not included as it will be created during first composer.json run 
 ├── .editorconfig    # Consistent editor formatting rules
+├── .env.example     # example environement file 
 ├── .gitattributes   # Line-ending normalization and archive export rules
 ├── .gitignore       # Untracked local, vendor, IDE, and cache files
-├── composer.json    # Composer metadata, dependencies, and autoloading
+├── .htaccess        # core htaccess file 
 ├── LICENSE          # MIT License
-└── README.md        # Project documentation
+├──README.md        # Project documentation
+└── composer.json    # Composer metadata, dependencies, and autoloading
 ```
 
 ## Files Details 
